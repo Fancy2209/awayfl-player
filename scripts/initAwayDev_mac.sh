@@ -21,6 +21,7 @@ echo [32m Checkout and link "@awayjs/core" module[0m
 cd core
 yarn
 yarn link
+yarn run build
 cd ..
 
 echo [32m Checkout and link "@awayjs/stage" module[0m
@@ -28,6 +29,7 @@ cd stage
 yarn
 yarn link
 yarn link @awayjs/core
+yarn run build
 cd ..
 
 echo [32m Checkout and link "@awayjs/view" module[0m
@@ -36,6 +38,7 @@ yarn
 yarn link
 yarn link @awayjs/core
 yarn link @awayjs/stage
+yarn run build
 cd ..
 
 echo [32m Checkout and link "@awayjs/renderer" module[0m
@@ -45,6 +48,7 @@ yarn link
 yarn link @awayjs/core
 yarn link @awayjs/stage
 yarn link @awayjs/view
+yarn run build
 cd ..
 
 echo [32m Checkout and link "@awayjs/graphics" module[0m
@@ -55,6 +59,7 @@ yarn link @awayjs/core
 yarn link @awayjs/stage
 yarn link @awayjs/view
 yarn link @awayjs/renderer
+yarn run build
 cd ..
 
 echo [32m Checkout and link "@awayjs/materials" module[0m
@@ -65,6 +70,7 @@ yarn link @awayjs/core
 yarn link @awayjs/stage
 yarn link @awayjs/renderer
 yarn link @awayjs/view
+yarn run build
 cd ..
 
 echo [32m Checkout and link "@awayjs/scene" module[0m
@@ -77,6 +83,7 @@ yarn link @awayjs/view
 yarn link @awayjs/renderer
 yarn link @awayjs/graphics
 yarn link @awayjs/materials
+yarn run build
 cd ..
 
 echo [32m Checkout and link "@awayjs/arcade" module[0m
@@ -107,6 +114,7 @@ yarn link @awayjs/renderer
 yarn link @awayjs/graphics
 yarn link @awayjs/materials
 yarn link @awayjs/scene
+yarn run build
 cd ..
 
 echo [32m Checkout and link "@awayfl/avm1" module[0m
@@ -121,6 +129,7 @@ yarn link @awayjs/graphics
 yarn link @awayjs/materials
 yarn link @awayjs/scene
 yarn link @awayfl/swf-loader
+yarn run build
 cd ..
 
 echo [32m Checkout and link "@awayfl/avm2" module[0m
@@ -135,6 +144,7 @@ yarn link @awayjs/materials
 yarn link @awayjs/scene
 yarn link @awayjs/stage
 yarn link @awayfl/swf-loader
+yarn run build
 cd ..
 
 echo [32m Checkout and link "@awayfl/playerglobal" module[0m
@@ -150,6 +160,7 @@ yarn link @awayjs/materials
 yarn link @awayjs/scene
 yarn link @awayfl/swf-loader
 yarn link @awayfl/avm2
+yarn run build
 cd ..
 
 echo [32m Checkout and link "awayfl-player" module[0m
